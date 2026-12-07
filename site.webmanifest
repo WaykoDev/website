@@ -1,0 +1,11 @@
+{
+  "name": "Wayko's blog",
+  "short_name": "Wayko",
+  "icons": [
+    { "src": "/img/icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "/img/icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ],
+  "theme_color": "#15111f",
+  "background_color": "#15111f",
+  "display": "standalone"
+}
